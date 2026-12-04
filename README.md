@@ -25,6 +25,7 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/liyachittilappilly/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/liyachittilappilly/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/liyachittilappilly/Leetcode/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/liyachittilappilly/Leetcode/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2574-left-and-right-sum-differences](https://github.com/liyachittilappilly/Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/liyachittilappilly/Leetcode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/liyachittilappilly/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -63,6 +64,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/liyachittilappilly/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2129-capitalize-the-title](https://github.com/liyachittilappilly/Leetcode/tree/master/2129-capitalize-the-title) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/liyachittilappilly/Leetcode/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/liyachittilappilly/Leetcode/tree/master/2255-count-prefixes-of-a-given-string) |
 | [3110-score-of-a-string](https://github.com/liyachittilappilly/Leetcode/tree/master/3110-score-of-a-string) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/liyachittilappilly/Leetcode/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3280-convert-date-to-binary](https://github.com/liyachittilappilly/Leetcode/tree/master/3280-convert-date-to-binary) |
