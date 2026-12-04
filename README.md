@@ -185,6 +185,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/liyachittilappilly/Leetcode/tree/master/0067-add-binary) |
+| [0191-number-of-1-bits](https://github.com/liyachittilappilly/Leetcode/tree/master/0191-number-of-1-bits) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/liyachittilappilly/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/liyachittilappilly/Leetcode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 ## Linked List
@@ -219,4 +220,8 @@
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/liyachittilappilly/Leetcode/tree/master/1051-height-checker) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/liyachittilappilly/Leetcode/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
