@@ -85,6 +85,7 @@
 | [2396-strictly-palindromic-number](https://github.com/liyachittilappilly/Leetcode/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/liyachittilappilly/Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/liyachittilappilly/Leetcode/tree/master/2469-convert-the-temperature) |
+| [2651-calculate-delayed-arrival-time](https://github.com/liyachittilappilly/Leetcode/tree/master/2651-calculate-delayed-arrival-time) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/liyachittilappilly/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/liyachittilappilly/Leetcode/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3280-convert-date-to-binary](https://github.com/liyachittilappilly/Leetcode/tree/master/3280-convert-date-to-binary) |
