@@ -25,6 +25,7 @@
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/liyachittilappilly/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/liyachittilappilly/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/liyachittilappilly/Leetcode/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2239-find-closest-number-to-zero](https://github.com/liyachittilappilly/Leetcode/tree/master/2239-find-closest-number-to-zero) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/liyachittilappilly/Leetcode/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/liyachittilappilly/Leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2540-minimum-common-value](https://github.com/liyachittilappilly/Leetcode/tree/master/2540-minimum-common-value) |
