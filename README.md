@@ -29,6 +29,7 @@
 | [2185-counting-words-with-a-given-prefix](https://github.com/liyachittilappilly/Leetcode/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2239-find-closest-number-to-zero](https://github.com/liyachittilappilly/Leetcode/tree/master/2239-find-closest-number-to-zero) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/liyachittilappilly/Leetcode/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2465-number-of-distinct-averages](https://github.com/liyachittilappilly/Leetcode/tree/master/2465-number-of-distinct-averages) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/liyachittilappilly/Leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2540-minimum-common-value](https://github.com/liyachittilappilly/Leetcode/tree/master/2540-minimum-common-value) |
 | [2574-left-and-right-sum-differences](https://github.com/liyachittilappilly/Leetcode/tree/master/2574-left-and-right-sum-differences) |
@@ -53,6 +54,7 @@
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/liyachittilappilly/Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/liyachittilappilly/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2396-strictly-palindromic-number](https://github.com/liyachittilappilly/Leetcode/tree/master/2396-strictly-palindromic-number) |
+| [2465-number-of-distinct-averages](https://github.com/liyachittilappilly/Leetcode/tree/master/2465-number-of-distinct-averages) |
 | [2540-minimum-common-value](https://github.com/liyachittilappilly/Leetcode/tree/master/2540-minimum-common-value) |
 | [3794-reverse-string-prefix](https://github.com/liyachittilappilly/Leetcode/tree/master/3794-reverse-string-prefix) |
 ## String
@@ -138,6 +140,7 @@
 | [0905-sort-array-by-parity](https://github.com/liyachittilappilly/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1051-height-checker](https://github.com/liyachittilappilly/Leetcode/tree/master/1051-height-checker) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/liyachittilappilly/Leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2465-number-of-distinct-averages](https://github.com/liyachittilappilly/Leetcode/tree/master/2465-number-of-distinct-averages) |
 | [2733-neither-minimum-nor-maximum](https://github.com/liyachittilappilly/Leetcode/tree/master/2733-neither-minimum-nor-maximum) |
 | [3467-transform-array-by-parity](https://github.com/liyachittilappilly/Leetcode/tree/master/3467-transform-array-by-parity) |
 | [3731-find-missing-elements](https://github.com/liyachittilappilly/Leetcode/tree/master/3731-find-missing-elements) |
@@ -186,6 +189,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/liyachittilappilly/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1748-sum-of-unique-elements](https://github.com/liyachittilappilly/Leetcode/tree/master/1748-sum-of-unique-elements) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/liyachittilappilly/Leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2465-number-of-distinct-averages](https://github.com/liyachittilappilly/Leetcode/tree/master/2465-number-of-distinct-averages) |
 | [2540-minimum-common-value](https://github.com/liyachittilappilly/Leetcode/tree/master/2540-minimum-common-value) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/liyachittilappilly/Leetcode/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/liyachittilappilly/Leetcode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
