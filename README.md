@@ -33,6 +33,7 @@
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/liyachittilappilly/Leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2540-minimum-common-value](https://github.com/liyachittilappilly/Leetcode/tree/master/2540-minimum-common-value) |
 | [2574-left-and-right-sum-differences](https://github.com/liyachittilappilly/Leetcode/tree/master/2574-left-and-right-sum-differences) |
+| [2706-buy-two-chocolates](https://github.com/liyachittilappilly/Leetcode/tree/master/2706-buy-two-chocolates) |
 | [2733-neither-minimum-nor-maximum](https://github.com/liyachittilappilly/Leetcode/tree/master/2733-neither-minimum-nor-maximum) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/liyachittilappilly/Leetcode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/liyachittilappilly/Leetcode/tree/master/2956-find-common-elements-between-two-arrays) |
@@ -138,6 +139,7 @@
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/liyachittilappilly/Leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1323-maximum-69-number](https://github.com/liyachittilappilly/Leetcode/tree/master/1323-maximum-69-number) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/liyachittilappilly/Leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2706-buy-two-chocolates](https://github.com/liyachittilappilly/Leetcode/tree/master/2706-buy-two-chocolates) |
 ## Sorting
 |  |
 | ------- |
@@ -145,6 +147,7 @@
 | [1051-height-checker](https://github.com/liyachittilappilly/Leetcode/tree/master/1051-height-checker) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/liyachittilappilly/Leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2465-number-of-distinct-averages](https://github.com/liyachittilappilly/Leetcode/tree/master/2465-number-of-distinct-averages) |
+| [2706-buy-two-chocolates](https://github.com/liyachittilappilly/Leetcode/tree/master/2706-buy-two-chocolates) |
 | [2733-neither-minimum-nor-maximum](https://github.com/liyachittilappilly/Leetcode/tree/master/2733-neither-minimum-nor-maximum) |
 | [3467-transform-array-by-parity](https://github.com/liyachittilappilly/Leetcode/tree/master/3467-transform-array-by-parity) |
 | [3731-find-missing-elements](https://github.com/liyachittilappilly/Leetcode/tree/master/3731-find-missing-elements) |
