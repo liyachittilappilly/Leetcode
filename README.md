@@ -9,6 +9,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/liyachittilappilly/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/liyachittilappilly/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/liyachittilappilly/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0414-third-maximum-number](https://github.com/liyachittilappilly/Leetcode/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/liyachittilappilly/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1051-height-checker](https://github.com/liyachittilappilly/Leetcode/tree/master/1051-height-checker) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/liyachittilappilly/Leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -149,6 +150,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0414-third-maximum-number](https://github.com/liyachittilappilly/Leetcode/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/liyachittilappilly/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1051-height-checker](https://github.com/liyachittilappilly/Leetcode/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/liyachittilappilly/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
