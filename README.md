@@ -15,6 +15,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/liyachittilappilly/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/liyachittilappilly/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/liyachittilappilly/Leetcode/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/liyachittilappilly/Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/liyachittilappilly/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1528-shuffle-string](https://github.com/liyachittilappilly/Leetcode/tree/master/1528-shuffle-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/liyachittilappilly/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -280,4 +281,12 @@
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/liyachittilappilly/Leetcode/tree/master/1952-three-divisors) |
+## Stack
+|  |
+| ------- |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/liyachittilappilly/Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/liyachittilappilly/Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 <!---LeetCode Topics End-->
