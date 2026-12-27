@@ -27,6 +27,7 @@
 | [1920-build-array-from-permutation](https://github.com/liyachittilappilly/Leetcode/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/liyachittilappilly/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/liyachittilappilly/Leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/liyachittilappilly/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/liyachittilappilly/Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/liyachittilappilly/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/liyachittilappilly/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -159,6 +160,7 @@
 | [0905-sort-array-by-parity](https://github.com/liyachittilappilly/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [1051-height-checker](https://github.com/liyachittilappilly/Leetcode/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/liyachittilappilly/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/liyachittilappilly/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/liyachittilappilly/Leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2465-number-of-distinct-averages](https://github.com/liyachittilappilly/Leetcode/tree/master/2465-number-of-distinct-averages) |
 | [2706-buy-two-chocolates](https://github.com/liyachittilappilly/Leetcode/tree/master/2706-buy-two-chocolates) |
@@ -174,6 +176,7 @@
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/liyachittilappilly/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0367-valid-perfect-square](https://github.com/liyachittilappilly/Leetcode/tree/master/0367-valid-perfect-square) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/liyachittilappilly/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/liyachittilappilly/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/liyachittilappilly/Leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2540-minimum-common-value](https://github.com/liyachittilappilly/Leetcode/tree/master/2540-minimum-common-value) |
 ## Brainteaser
