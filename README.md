@@ -95,6 +95,7 @@
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/liyachittilappilly/Leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/liyachittilappilly/Leetcode/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/liyachittilappilly/Leetcode/tree/master/3794-reverse-string-prefix) |
+| [3894-traffic-signal-color](https://github.com/liyachittilappilly/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -124,6 +125,7 @@
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/liyachittilappilly/Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3516-find-closest-person](https://github.com/liyachittilappilly/Leetcode/tree/master/3516-find-closest-person) |
 | [3783-mirror-distance-of-an-integer](https://github.com/liyachittilappilly/Leetcode/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/liyachittilappilly/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -140,6 +142,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/liyachittilappilly/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/liyachittilappilly/Leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3701-compute-alternating-sum](https://github.com/liyachittilappilly/Leetcode/tree/master/3701-compute-alternating-sum) |
+| [3894-traffic-signal-color](https://github.com/liyachittilappilly/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/liyachittilappilly/Leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Prefix Sum
 |  |
